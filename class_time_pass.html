@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MÉTODO FALA – Masterclass: The Psychology of Time (B1)</title>
+<!-- Tailwind CSS & Phosphor Icons -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          deepBlue: '#0F172A',
+          bodyLight: '#F8FAFC',
+          orangeAction: '#C2410C',
+          orangeHover: '#EA580C',
+          darkSlate: '#334155',
+          softSand: '#F1F5F9',
+        }
+      }
+    }
+  }
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap');
+  body { font-family: 'Inter', sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', monospace; }
+  .section { display: none; }
+  .section.active { display: block; animation: fadeUp .3s ease forwards; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .perspective-1000 { perspective: 1000px; }
+  .transform-style-3d { transform-style: preserve-3d; }
+  .backface-hidden { backface-visibility: hidden; }
+  .rotate-y-180 { transform: rotateY(180deg); }
+</style>
+</head>
+<body class="bg-deepBlue text-darkSlate min-h-screen text-[17px] antialiased">
+
+<!-- HEADER FALA COM PROGRESSO -->
+<header class="bg-deepBlue sticky top-0 z-50 border-b border-slate-800 shadow-md">
+  <div class="max-w-[1000px] mx-auto px-6 py-4 flex items-center justify-between gap-4">
+    <div class="flex items-center gap-3">
+      <div class="flex-shrink-0">
+        <button type="button" onclick="goTo(1)" class="cursor-pointer hover:opacity-95 text-left focus:outline-none transition-opacity group bg-transparent border-0 p-0" title="Return to start">
+          <span class="text-white font-bold tracking-wider text-lg mono group-hover:text-orangeAction transition-colors block">MÉTODO <span class="text-orangeAction">FALA</span></span>
+          <span class="block text-[10px] text-slate-400 font-mono uppercase tracking-widest">Masterclass · B1 Time Perception</span>
+        </button>
+      </div>
+      <div class="h-6 w-[1px] bg-slate-700 hidden sm:block"></div>
+      <div class="hidden sm:block">
+        <h1 class="text-base font-bold text-white tracking-wide">The Psychology of Time: Why Time Feels Faster</h1>
+        <p class="text-xs text-slate-400">Cognitive Perspective &amp; Comparative Structures · Transitioning B1</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider mono" id="progressLabel">Step 1 / 5</span>
+      <div class="w-24 sm:w-32 h-2.5 bg-slate-800 rounded-full overflow-hidden border border-slate-700">
+        <div class="h-full bg-orangeAction rounded-full transition-all duration-300" id="progressFill" style="width:20%"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN WORKSPACE -->
+<div class="bg-bodyLight w-full min-h-[calc(100vh-69px)]">
+  <main class="max-w-[1000px] mx-auto px-6 py-8 pb-24">
+
+    <!-- STEP 1 – WARM-UP & SCENARIO HOOK -->
+    <div class="section active" id="sec1">
+      <span class="inline-block text-xs font-bold tracking-widest text-orangeAction uppercase bg-orange-50 px-3 py-1 rounded-full mb-3 border border-orange-100 font-mono">Step 1: Scenario Hook &amp; Speaking Kickoff (5-8 min)</span>
+      <h2 class="text-3xl font-bold text-deepBlue mb-2 leading-tight">Why Do Years Go By Faster As We Grow Older?</h2>
+      <p class="text-base text-slate-500 mb-6 leading-relaxed">Have you ever noticed that summer vacations felt endless when you were a child, but now entire years pass in the blink of an eye? This psychological phenomenon sparks deep philosophical and scientific conversations. Answer out loud:</p>
+
+      <!-- HERO BANNER -->
+      <div class="w-full h-52 rounded-2xl overflow-hidden mb-6 shadow-sm border border-slate-200 bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-900 flex items-center justify-between p-8 relative">
+        <div class="space-y-2 z-10 max-w-lg">
+          <span class="text-xs font-mono text-orangeAction bg-orange-950/80 px-2.5 py-1 rounded border border-orange-800 uppercase font-bold">Cognitive Psychology</span>
+          <h3 class="text-white font-bold text-xl">The Acceleration of Time</h3>
+          <p class="text-slate-300 text-xs leading-relaxed">Exploring memory encoding, proportional theory, and routine habits.</p>
+        </div>
+        <div class="hidden sm:flex items-center justify-center z-10 text-orangeAction opacity-90">
+          <i class="ph-bold ph-hourglass text-6xl"></i>
+        </div>
+      </div>
+
+      <!-- WARM-UP DISCUSSION BOX -->
+      <div class="bg-slate-900 text-white rounded-2xl p-6 shadow-md mb-6 border border-slate-800 space-y-4">
+        <div class="flex items-center gap-2 text-orangeAction font-bold uppercase tracking-wider text-xs font-mono">
+          <i class="ph-bold ph-chats-teardrop text-base animate-pulse"></i> Speaking Warm-up Prompts (B1 Level)
+        </div>
+        <div class="space-y-2.5 font-mono text-xs sm:text-sm text-slate-200 leading-relaxed">
+          <p>💬 <strong>1.</strong> Do you feel like time moves much faster now than it did five years ago?</p>
+          <p>💬 <strong>2.</strong> Why do childhood summers feel so long compared to adult months?</p>
+          <p>💬 <strong>3.</strong> How does having a repetitive daily routine affect your memory of time passing?</p>
+        </div>
+      </div>
+
+      <!-- NAVEGAÇÃO STEP 1 -->
+      <div class="flex justify-end pt-4">
+        <button type="button" class="bg-orangeAction hover:bg-orangeHover text-white font-bold px-8 py-4 rounded-xl flex items-center gap-3 transition-all transform hover:-translate-y-0.5 shadow-md text-base cursor-pointer" onclick="goTo(2)">
+          Next: Vocabulary Lab <i class="ph-bold ph-arrow-right text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 2 – FLASHCARDS VOCABULARY LAB -->
+    <div class="section" id="sec2">
+      <span class="inline-block text-xs font-bold tracking-widest text-orangeAction uppercase bg-orange-50 px-3 py-1 rounded-full mb-3 border border-orange-100 font-mono">Step 2: Vocabulary Lab (8-10 min)</span>
+      <h2 class="text-2xl font-bold text-deepBlue mb-2">Essential Time &amp; Memory Vocabulary</h2>
+      <p class="text-slate-500 mb-6 text-sm leading-relaxed">Click any card to inspect definitions, phonetic context, and text-to-speech audio:</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-6" id="flashcardsGrid"></div>
+
+      <!-- NAVEGAÇÃO STEP 2 -->
+      <div class="flex justify-between items-center pt-4">
+        <button type="button" class="bg-white hover:bg-slate-100 text-deepBlue font-bold px-7 py-3.5 rounded-xl border border-slate-300 flex items-center gap-2.5 transition-colors shadow-sm text-sm cursor-pointer" onclick="goTo(1)">
+          <i class="ph-bold ph-arrow-left text-base"></i> Back
+        </button>
+        <button type="button" class="bg-orangeAction hover:bg-orangeHover text-white font-bold px-8 py-4 rounded-xl flex items-center gap-3 transition-all transform hover:-translate-y-0.5 shadow-md text-base cursor-pointer" onclick="goTo(3)">
+          Next: Grammar Calibration <i class="ph-bold ph-arrow-right text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 3 – GRAMMAR CALIBRATION -->
+    <div class="section" id="sec3">
+      <span class="inline-block text-xs font-bold tracking-widest text-orangeAction uppercase bg-orange-50 px-3 py-1 rounded-full mb-3 border border-orange-100 font-mono">Step 3: Grammar Calibration (10-12 min)</span>
+      <h2 class="text-2xl font-bold text-deepBlue mb-2">Comparative Structures &amp; Past Habits (*Used to* / *Would*)</h2>
+      <p class="text-slate-500 mb-6 text-sm">To discuss how time perception changes, you need advanced comparatives (<em>the older we get, the faster...</em>) and past habit structures (<em>used to</em>):</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 text-xs">
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm space-y-2">
+          <span class="font-bold text-orangeAction block uppercase font-mono tracking-wider text-[10px]">1. The + Comparative, The + Comparative</span>
+          <div class="p-2.5 bg-slate-50 rounded border font-mono text-[11px] text-slate-700 space-y-1">
+            <p>• <strong>The older</strong> we get, <strong>the faster</strong> time moves.</p>
+            <p>• <strong>The busier</strong> you are, <strong>the shorter</strong> days feel.</p>
+          </div>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm space-y-2">
+          <span class="font-bold text-emerald-700 block uppercase font-mono tracking-wider text-[10px]">2. Past Habits with *Used to*</span>
+          <div class="p-2.5 bg-slate-50 rounded border font-mono text-[11px] text-slate-700 space-y-1">
+            <p>• Summers <strong>used to feel</strong> much longer.</p>
+            <p>• We <strong>used to have</strong> more free time as kids.</p>
+          </div>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm space-y-2">
+          <span class="font-bold text-indigo-700 block uppercase font-mono tracking-wider text-[10px]">3. Proportional Comparisons (*As... as*)</span>
+          <div class="p-2.5 bg-slate-50 rounded border font-mono text-[11px] text-slate-700 space-y-1">
+            <p>• Days don't pass <strong>as slowly as</strong> before.</p>
+            <p>• A year isn't <strong>as long as</strong> it felt in childhood.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE DRILLS -->
+      <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm mb-6 space-y-4">
+        <h4 class="text-xs font-bold font-mono text-slate-400 uppercase tracking-wider">Calibration Drills (4 Challenges)</h4>
+        
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-1.5" id="g-q-1">
+          <p class="font-semibold text-slate-800">1. "______ we get, ______ we notice time passing."</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="markGrammarDrill(1, 'correct', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">The older / the faster</button>
+            <button type="button" onclick="markGrammarDrill(1, 'wrong', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">Older / faster</button>
+          </div>
+          <p class="feedback hidden text-[11px] font-bold"></p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-1.5" id="g-q-2">
+          <p class="font-semibold text-slate-800">2. "When I was a child, I ______ play outside every afternoon."</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="markGrammarDrill(2, 'correct', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">used to</button>
+            <button type="button" onclick="markGrammarDrill(2, 'wrong', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">use to</button>
+          </div>
+          <p class="feedback hidden text-[11px] font-bold"></p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-1.5" id="g-q-3">
+          <p class="font-semibold text-slate-800">3. "Adult life isn't ______ exciting ______ childhood summers."</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="markGrammarDrill(3, 'correct', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">as / as</button>
+            <button type="button" onclick="markGrammarDrill(3, 'wrong', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">so / than</button>
+          </div>
+          <p class="feedback hidden text-[11px] font-bold"></p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-1.5" id="g-q-4">
+          <p class="font-semibold text-slate-800">4. "______ routine we have, ______ our memory records distinct events."</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="markGrammarDrill(4, 'correct', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">The more repetitive / the less</button>
+            <button type="button" onclick="markGrammarDrill(4, 'wrong', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">More repetitive / less</button>
+          </div>
+          <p class="feedback hidden text-[11px] font-bold"></p>
+        </div>
+      </div>
+
+      <!-- NAVEGAÇÃO STEP 3 -->
+      <div class="flex justify-between items-center pt-4">
+        <button type="button" class="bg-white hover:bg-slate-100 text-deepBlue font-bold px-7 py-3.5 rounded-xl border border-slate-300 flex items-center gap-2.5 transition-colors shadow-sm text-sm cursor-pointer" onclick="goTo(2)">
+          <i class="ph-bold ph-arrow-left text-base"></i> Back
+        </button>
+        <button type="button" class="bg-orangeAction hover:bg-orangeHover text-white font-bold px-8 py-4 rounded-xl flex items-center gap-3 transition-all transform hover:-translate-y-0.5 shadow-md text-base cursor-pointer" onclick="goTo(4)">
+          Next: Strategic Discussion Case Files <i class="ph-bold ph-arrow-right text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 4 – STRATEGIC CASE FILES -->
+    <div class="section" id="sec4">
+      <span class="inline-block text-xs font-bold tracking-widest text-orangeAction uppercase bg-orange-50 px-3 py-1 rounded-full mb-3 border border-orange-100 font-mono">Step 4: Strategic Case Files (15-18 min)</span>
+      <h2 class="text-2xl font-bold text-deepBlue mb-2">5 Psychological Time Scenarios</h2>
+      <p class="text-slate-500 mb-6 text-sm">Select a scenario to analyze how memory, routine, and aging warp our sense of time:</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-6">
+        <div class="md:col-span-4 space-y-2 flex flex-col">
+          <span class="text-xs font-bold text-slate-400 uppercase font-mono block">Choose Scenario:</span>
+          
+          <button type="button" onclick="triggerDilemmaScenario('childhood')" id="btn-scen-childhood" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-sun"></i></span>
+            <div><strong class="text-deepBlue block">1. Childhood Summers</strong><span class="text-slate-400">Why days felt endless</span></div>
+          </button>
+
+          <button type="button" onclick="triggerDilemmaScenario('routine')" id="btn-scen-routine" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-repeat"></i></span>
+            <div><strong class="text-deepBlue block">2. The Adult Routine</strong><span class="text-slate-400">Weeks merging together</span></div>
+          </button>
+
+          <button type="button" onclick="triggerDilemmaScenario('novelty')" id="btn-scen-novelty" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-airplane-tilt"></i></span>
+            <div><strong class="text-deepBlue block">3. The Power of Travel</strong><span class="text-slate-400">How novelty slows time</span></div>
+          </button>
+
+          <button type="button" onclick="triggerDilemmaScenario('proportional')" id="btn-scen-proportional" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-chart-pie"></i></span>
+            <div><strong class="text-deepBlue block">4. Proportional Theory</strong><span class="text-slate-400">A year as a % of life</span></div>
+          </button>
+
+          <button type="button" onclick="triggerDilemmaScenario('technology')" id="btn-scen-technology" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-device-mobile"></i></span>
+            <div><strong class="text-deepBlue block">5. Instant Gratification</strong><span class="text-slate-400">Screens &amp; rushed days</span></div>
+          </button>
+        </div>
+
+        <div class="md:col-span-8 space-y-4">
+          <div id="dilemma-data-panel" class="hidden rounded-xl bg-white border border-slate-200 text-xs leading-relaxed shadow-sm overflow-hidden">
+            <div class="w-full h-[120px] bg-slate-900 flex items-center justify-center text-orangeAction text-4xl">
+              <span id="dilemma-icon-large"><i class="ph-bold ph-sun"></i></span>
+            </div>
+            <div class="p-4">
+              <div class="flex items-center gap-2 mb-2 border-b pb-2">
+                <strong id="dilemma-title" class="text-deepBlue uppercase tracking-wider font-mono">Select a scenario</strong>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+                <div class="bg-rose-50/40 p-3 rounded-lg border border-rose-100">
+                  <span class="font-bold text-rose-700 block uppercase text-[9px] font-mono mb-1">Key Phenomenon</span>
+                  <p id="dilemma-pros" class="text-slate-600 font-medium"></p>
+                </div>
+                <div class="bg-emerald-50/40 p-3 rounded-lg border border-emerald-100">
+                  <span class="font-bold text-emerald-700 block uppercase text-[9px] font-mono mb-1">Grammar Target</span>
+                  <p id="dilemma-cons" class="text-slate-600 font-medium"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="teacher-talk-panel" class="hidden p-4 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 text-xs shadow-md">
+            <div class="flex items-center gap-2 text-orangeAction font-bold uppercase tracking-wider text-[10px] mb-2 font-mono">
+              <i class="ph-bold ph-chats-teardrop text-sm animate-pulse"></i> Guided Discussion Prompts
+            </div>
+            <div id="teacher-questions-box" class="space-y-2 font-mono text-white text-xs leading-relaxed bg-slate-950 p-3 rounded-lg border border-slate-800"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STATUS CONFIRMATION -->
+      <div class="bg-white border border-slate-200 rounded-xl p-4 flex justify-between items-center shadow-sm mb-4">
+        <div class="flex gap-3 items-center">
+          <div class="p-2 bg-slate-100 rounded-lg text-base"><i class="ph ph-check-square text-orangeAction"></i></div>
+          <div>
+            <h4 class="text-xs font-bold text-deepBlue">Interactive Case Analysis Completed</h4>
+            <p class="text-[11px] text-slate-500">Check this box to unlock the final Sentence Architect exercise.</p>
+          </div>
+        </div>
+        <label class="flex items-center gap-2 cursor-pointer select-none">
+          <input type="checkbox" id="instr-check" onchange="toggleStep5Button()" class="rounded border-slate-300 text-orangeAction focus:ring-orangeAction w-4 h-4 cursor-pointer">
+          <span class="text-xs font-bold text-slate-600 uppercase">Confirmed</span>
+        </label>
+      </div>
+
+      <!-- NAVEGAÇÃO STEP 4 -->
+      <div class="flex justify-between items-center pt-4">
+        <button type="button" class="bg-white hover:bg-slate-100 text-deepBlue font-bold px-7 py-3.5 rounded-xl border border-slate-300 flex items-center gap-2.5 transition-colors shadow-sm text-sm cursor-pointer" onclick="goTo(3)">
+          <i class="ph-bold ph-arrow-left text-base"></i> Back
+        </button>
+        <button type="button" id="btn-to-step5" class="bg-orangeAction hover:bg-orangeHover text-white font-bold px-8 py-4 rounded-xl hidden items-center gap-3 transition-all transform hover:-translate-y-0.5 shadow-md text-base cursor-pointer" onclick="goTo(5)">
+          Next: Sentence Architect <i class="ph-bold ph-arrow-right text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 5 – SENTENCE ARCHITECT -->
+    <div class="section" id="sec5">
+      <span class="inline-block text-xs font-bold tracking-widest text-emerald-700 uppercase bg-emerald-50 px-3 py-1 rounded-full mb-3 border border-emerald-100 font-mono">Step 5: Sentence Architect (10-15 min)</span>
+      <h2 class="text-2xl font-bold text-deepBlue mb-2">Syntax Builder: Assembling Time Perception Sentences</h2>
+      <p class="text-sm text-slate-500 mb-6">Click the word tiles in the correct order to construct advanced comparative sentences:</p>
+
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm mb-6 space-y-6">
+        <div class="flex items-center justify-between border-b pb-3">
+          <span class="text-xs font-mono font-bold text-orangeAction uppercase" id="builder-counter">Sentence 1 of 3</span>
+          <span class="text-xs font-mono text-slate-400">Target: Comparative Syntax</span>
+        </div>
+
+        <div>
+          <span class="text-xs font-mono text-slate-400 block mb-1">Portuguese Reference:</span>
+          <p id="builder-target-ref" class="text-sm sm:text-base font-semibold text-deepBlue bg-slate-50 p-3 rounded-xl border border-slate-200">
+            Carregando referência...
+          </p>
+        </div>
+
+        <!-- DROP ZONE -->
+        <div>
+          <span class="text-xs font-mono text-slate-400 block mb-1">Your Built Sentence:</span>
+          <div id="builder-slot-zone" class="min-h-[60px] p-3 bg-slate-900 rounded-xl border border-slate-800 flex flex-wrap gap-2 items-center"></div>
+        </div>
+
+        <!-- AVAILABLE TILES -->
+        <div>
+          <span class="text-xs font-mono text-slate-400 block mb-1">Available Tiles:</span>
+          <div id="builder-tiles-zone" class="min-h-[60px] p-3 bg-slate-100 rounded-xl border border-slate-200 flex flex-wrap gap-2 items-center"></div>
+        </div>
+
+        <div class="flex justify-between items-center pt-2">
+          <button type="button" onclick="resetCurrentSentence()" class="bg-white hover:bg-slate-100 text-deepBlue border border-slate-200 text-xs font-semibold px-4 py-2 rounded-lg transition-all cursor-pointer">
+            Reset Tiles
+          </button>
+          <button type="button" onclick="checkBuiltSentence()" class="bg-orangeAction hover:bg-orangeHover text-white text-xs font-semibold px-6 py-2.5 rounded-lg transition-all shadow cursor-pointer">
+            Check Sentence
+          </button>
+        </div>
+
+        <div id="builder-feedback" class="hidden p-3 rounded-xl text-xs font-mono"></div>
+      </div>
+
+      <div class="bg-slate-900 text-white rounded-xl p-5 text-center shadow-md border border-slate-800">
+        <h4 class="text-sm font-bold mb-1 font-mono uppercase tracking-wider text-orangeAction">Save Learning Progress</h4>
+        <p class="text-xs text-slate-400 mb-4 leading-relaxed">Completed all 5 steps of the Psychology of Time Masterclass?</p>
+        <button type="button" onclick="alert('Session completed successfully! Time perception structures fully consolidated.')" class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-deepBlue font-bold uppercase px-5.5 py-3.5 rounded-xl transition-all shadow font-mono cursor-pointer">
+          Finish Masterclass <i class="ph-bold ph-check text-base"></i>
+        </button>
+      </div>
+
+      <!-- NAVEGAÇÃO STEP 5 -->
+      <div class="flex justify-start pt-4">
+        <button type="button" class="bg-white hover:bg-slate-100 text-deepBlue font-bold px-7 py-3.5 rounded-xl border border-slate-300 flex items-center gap-2.5 transition-colors shadow-sm text-sm cursor-pointer" onclick="goTo(4)">
+          <i class="ph-bold ph-arrow-left text-base"></i> Back
+        </button>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- SCRIPT LOGIC -->
+<script>
+let currentSection = 1;
+
+// 1. NAVEGAÇÃO ENTRE PASSOS
+function goTo(n) {
+  const targetId = 'sec' + n;
+  const targetEl = document.getElementById(targetId);
+  if (!targetEl) return;
+
+  document.querySelectorAll('.section').forEach(sec => {
+    sec.classList.remove('active');
+  });
+
+  targetEl.classList.add('active');
+  currentSection = n;
+
+  const progressFill = document.getElementById('progressFill');
+  const progressLabel = document.getElementById('progressLabel');
+  if (progressFill) progressFill.style.width = (n * 20) + '%';
+  if (progressLabel) progressLabel.textContent = 'Step ' + n + ' / 5';
+
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function toggleStep5Button() {
+  const isChecked = document.getElementById('instr-check').checked;
+  const btn = document.getElementById('btn-to-step5');
+  if (btn) {
+    if (isChecked) {
+      btn.classList.remove('hidden');
+      btn.classList.add('inline-flex');
+    } else {
+      btn.classList.add('hidden');
+      btn.classList.remove('inline-flex');
+    }
+  }
+}
+
+// 2. FLASHCARDS LAB
+const flashcardsData = [
+  { en: "Perception", def: "The way in which something is regarded, understood, or interpreted.", ex: "Our perception of time changes as we grow older.", icon: "ph-eye", color: "bg-blue-600" },
+  { en: "Proportional", def: "Corresponding in size or amount to something else.", ex: "Time feels proportional to the total years you have lived.", icon: "ph-chart-pie", color: "bg-indigo-600" },
+  { en: "Novelty", def: "The quality of being new, original, or unusual.", ex: "Travel provides novelty that slows down time perception.", icon: "ph-airplane-tilt", color: "bg-emerald-600" },
+  { en: "Monotony", def: "Lack of variety and interest; tedious repetition.", ex: "Daily monotony makes weeks blend together instantly.", icon: "ph-repeat", color: "bg-amber-600" },
+  { en: "Encoding", def: "The initial learning and recording of information in memory.", ex: "New experiences require deep mental encoding.", icon: "ph-cpu", color: "bg-cyan-600" },
+  { en: "Retrospective", def: "Looking back on or dealing with past events or situations.", ex: "In retrospective, that year felt surprisingly fast.", icon: "ph-clock-counter-clockwise", color: "bg-purple-600" },
+  { en: "Blur", def: "A thing that cannot be seen clearly or remembered distinctly.", ex: "Without memorable events, last year is a blur.", icon: "ph-cloud", color: "bg-rose-600" },
+  { en: "Routine", def: "A sequence of actions regularly followed.", ex: "Breaking your routine creates distinct memories.", icon: "ph-calendar", color: "bg-slate-700" }
+];
+
+function renderFlashcards() {
+  const grid = document.getElementById('flashcardsGrid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  flashcardsData.forEach((card, idx) => {
+    let wrapper = document.createElement('div');
+    wrapper.className = "perspective-1000 w-full h-64 cursor-pointer";
+    wrapper.onclick = function() {
+      this.querySelector('.card-inner').classList.toggle('rotate-y-180');
+    };
+    wrapper.innerHTML = `
+      <div class="card-inner relative w-full h-full duration-500 transform-style-3d shadow-sm rounded-xl">
+        <div class="absolute inset-0 w-full h-full bg-white border border-slate-200 rounded-xl overflow-hidden flex flex-col justify-between backface-hidden">
+          <div class="h-28 w-full ${card.color} flex items-center justify-center text-white">
+            <i class="ph-bold ${card.icon} text-5xl"></i>
+          </div>
+          <div class="p-3 flex flex-col justify-between flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-[9px] font-mono text-slate-400 uppercase">#${idx+1} · Click</span>
+              <button type="button" onclick="event.stopPropagation(); audioSpeak('${card.en}')" class="w-6 h-6 rounded-full bg-orange-50 text-orangeAction flex items-center justify-center hover:bg-orangeAction hover:text-white transition-colors cursor-pointer">
+                <i class="ph-bold ph-speaker-high text-xs"></i>
+              </button>
+            </div>
+            <div class="text-center"><h4 class="text-deepBlue font-mono font-bold text-xs">${card.en}</h4></div>
+          </div>
+        </div>
+        <div class="absolute inset-0 w-full h-full bg-deepBlue text-white rounded-xl p-4 flex flex-col justify-between backface-hidden rotate-y-180">
+          <div class="flex items-center justify-between">
+            <span class="text-[9px] font-mono text-orangeAction uppercase">Vocabulary Lab</span>
+            <span class="text-[9px] font-mono text-slate-400">Time B1</span>
+          </div>
+          <div class="space-y-1.5 text-left">
+            <p class="text-[11px] text-slate-200 leading-snug"><strong>Meaning:</strong> ${card.def}</p>
+            <p class="text-[11px] text-orange-300 italic leading-snug"><strong>Ex:</strong> "${card.ex}"</p>
+          </div>
+          <div class="text-center"><span class="text-[9px] text-slate-400 italic">Back Side</span></div>
+        </div>
+      </div>
+    `;
+    grid.appendChild(wrapper);
+  });
+}
+
+function audioSpeak(word) {
+  window.speechSynthesis.cancel();
+  const tts = new SpeechSynthesisUtterance(word);
+  tts.lang = 'en-US';
+  tts.rate = 0.85;
+  window.speechSynthesis.speak(tts);
+}
+
+// 3. DRILLS GRAMATICAIS
+function markGrammarDrill(qNum, status, btn) {
+  const row = document.getElementById('g-q-' + qNum);
+  const fb = row.querySelector('.feedback');
+  fb.classList.remove('hidden');
+  row.querySelectorAll('button').forEach(b => b.className = "bg-white border px-3 py-1.5 rounded-lg text-slate-700 font-medium text-xs border-slate-200 hover:bg-slate-50 transition-all cursor-pointer");
+
+  if (status === 'correct') {
+    btn.className = "bg-emerald-50 border border-emerald-400 text-emerald-800 font-semibold px-3 py-1.5 rounded-lg text-xs";
+    fb.className = "feedback text-[11px] font-bold text-emerald-600 mt-1";
+    fb.textContent = "✓ Correct! Impeccable comparative syntax.";
+  } else {
+    btn.className = "bg-rose-50 border border-rose-400 text-rose-800 font-semibold px-3 py-1.5 rounded-lg text-xs";
+    fb.className = "feedback text-[11px] font-bold text-rose-600 mt-1";
+    fb.textContent = "✗ Incorrect structure. Review comparative patterns.";
+  }
+}
+
+// 4. STEP 4: CASOS ESTRATÉGICOS
+const dilemmaScenariosData = {
+  childhood: {
+    icon: "ph-sun",
+    title: "1. Childhood Summers",
+    pros: "Exploring proportional theory and memory density in early years.",
+    cons: "Target Structure: 'When we were kids, a year used to feel like an entire era.'",
+    questions: [
+      "1. Why do childhood experiences feel so much more intense and prolonged?",
+      "2. How does the proportion of a single year change relative to our total age?"
+    ],
+    btnId: "btn-scen-childhood"
+  },
+  routine: {
+    icon: "ph-repeat",
+    title: "2. The Adult Routine",
+    pros: "Analyzing how automated daily tasks cause weeks to merge into a blur.",
+    cons: "Target Structure: 'The more repetitive our routine is, the faster the months vanish.'",
+    questions: [
+      "1. How can working adults break monotony to make their time feel richer?",
+      "2. Why does the brain stop recording detailed memories during predictable weeks?"
+    ],
+    btnId: "btn-scen-routine"
+  },
+  novelty: {
+    icon: "ph-airplane-tilt",
+    title: "3. The Power of Travel",
+    pros: "Discussing how unfamiliar environments force deep mental encoding.",
+    cons: "Target Structure: 'Traveling makes time slow down because we process brand new stimuli.'",
+    questions: [
+      "1. Have you noticed that a one-week vacation feels longer in memory than a month of office work?",
+      "2. What makes travel such a powerful tool for stretching time perception?"
+    ],
+    btnId: "btn-scen-novelty"
+  },
+  proportional: {
+    icon: "ph-chart-pie",
+    title: "4. Proportional Theory",
+    pros: "Examining philosopher Paul Janet's mathematical explanation of aging.",
+    cons: "Target Structure: 'To a 10-year-old, one year is 10% of life, but to a 50-year-old, it is only 2%.'",
+    questions: [
+      "1. Does mathematical proportion alone explain why older adults feel time accelerate?",
+      "2. How does psychological perspective alter this mathematical model?"
+    ],
+    btnId: "btn-scen-proportional"
+  },
+  technology: {
+    icon: "ph-device-mobile",
+    title: "5. Instant Gratification",
+    pros: "Evaluating how fast-paced screens and instant notifications warp our patience.",
+    cons: "Target Structure: 'As digital speed increases, our tolerance for waiting decreases.'",
+    questions: [
+      "1. Do smartphones and social media accelerate our subjective experience of days?",
+      "2. What are the benefits of practicing digital offline stillness?"
+    ],
+    btnId: "btn-scen-technology"
+  }
+};
+
+function triggerDilemmaScenario(key) {
+  const data = dilemmaScenariosData[key];
+  document.querySelectorAll('[id^="btn-scen-"]').forEach(b => {
+    b.className = "w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer";
+  });
+  document.getElementById(data.btnId).className = "w-full text-left bg-orangeAction border border-orangeAction text-white p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all font-semibold shadow-sm cursor-pointer";
+
+  document.getElementById('dilemma-data-panel').classList.remove('hidden');
+  document.getElementById('teacher-talk-panel').classList.remove('hidden');
+
+  document.getElementById('dilemma-icon-large').innerHTML = `<i class="ph-bold ${data.icon}"></i>`;
+  document.getElementById('dilemma-title').textContent = data.title;
+  document.getElementById('dilemma-pros').textContent = data.pros;
+  document.getElementById('dilemma-cons').textContent = data.cons;
+
+  const qBox = document.getElementById('teacher-questions-box');
+  qBox.innerHTML = data.questions.map(q => `<p class="font-medium p-1">• ${q}</p>`).join('');
+}
+
+// 5. STEP 5: SENTENCE ARCHITECT
+const builderSentences = [
+  {
+    ref: "Quanto mais velho ficamos, mais rápido o tempo parece passar.",
+    correct: ["The", "older", "we", "get,", "the", "faster", "time", "seems", "to", "pass."],
+    shuffled: ["older", "The", "get,", "we", "time", "faster", "the", "pass.", "seems", "to"]
+  },
+  {
+    ref: "Os verões costumavam parecer muito mais longos quando éramos crianças.",
+    correct: ["Summers", "used", "to", "feel", "much", "longer", "when", "we", "were", "kids."],
+    shuffled: ["feel", "to", "Summers", "used", "longer", "much", "kids.", "when", "we", "were"]
+  },
+  {
+    ref: "A vida adulta não é tão lenta quanto os anos de infância.",
+    correct: ["Adult", "life", "isn't", "as", "slow", "as", "childhood", "years."],
+    shuffled: ["as", "life", "Adult", "slow", "isn't", "years.", "as", "childhood"]
+  }
+];
+
+let currentBuilderIdx = 0;
+
+function loadBuilderSentence() {
+  const item = builderSentences[currentBuilderIdx];
+  document.getElementById('builder-counter').textContent = `Sentence ${currentBuilderIdx + 1} of ${builderSentences.length}`;
+  document.getElementById('builder-target-ref').textContent = item.ref;
+  
+  const slotZone = document.getElementById('builder-slot-zone');
+  const tilesZone = document.getElementById('builder-tiles-zone');
+  slotZone.innerHTML = '';
+  tilesZone.innerHTML = '';
+  
+  document.getElementById('builder-feedback').classList.add('hidden');
+
+  item.shuffled.forEach((word) => {
+    let tile = document.createElement('button');
+    tile.type = "button";
+    tile.className = "bg-white hover:bg-orange-50 border border-slate-300 text-deepBlue font-mono text-xs px-3 py-2 rounded-lg shadow-sm transition-all cursor-pointer";
+    tile.textContent = word;
+    tile.onclick = function() {
+      if (tile.parentElement === tilesZone) {
+        slotZone.appendChild(tile);
+      } else {
+        tilesZone.appendChild(tile);
+      }
+    };
+    tilesZone.appendChild(tile);
+  });
+}
+
+function resetCurrentSentence() {
+  loadBuilderSentence();
+}
+
+function checkBuiltSentence() {
+  const slotZone = document.getElementById('builder-slot-zone');
+  const userWords = Array.from(slotZone.children).map(t => t.textContent);
+  const correctWords = builderSentences[currentBuilderIdx].correct;
+  
+  const fb = document.getElementById('builder-feedback');
+  fb.classList.remove('hidden');
+
+  const isMatch = userWords.length === correctWords.length && userWords.every((w, i) => w === correctWords[i]);
+
+  if (isMatch) {
+    fb.className = "p-3 rounded-xl text-xs font-mono bg-emerald-50 border border-emerald-300 text-emerald-900";
+    fb.textContent = "✓ Correct comparative structure! Sentence assembled impeccably.";
+    setTimeout(() => {
+      currentBuilderIdx++;
+      if (currentBuilderIdx < builderSentences.length) {
+        loadBuilderSentence();
+      } else {
+        document.getElementById('builder-counter').textContent = "Completed! 🎉";
+        document.getElementById('builder-target-ref').textContent = "Parabéns! Estruturas de percepção temporal consolidadas com sucesso.";
+      }
+    }, 1500);
+  } else {
+    fb.className = "p-3 rounded-xl text-xs font-mono bg-rose-50 border border-rose-300 text-rose-900";
+    fb.textContent = "✗ Word order incorrect. Re-examine the comparative clauses.";
+  }
+}
+
+// INICIALIZAÇÃO
+document.addEventListener('DOMContentLoaded', () => {
+  renderFlashcards();
+  loadBuilderSentence();
+});
+</script>
+</body>
+</html>
