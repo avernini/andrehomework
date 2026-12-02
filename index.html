@@ -86,7 +86,7 @@
 
       <div class="grid grid-cols-2 gap-3 text-center">
         <div class="bg-slate-800/60 border border-slate-700/60 p-4 rounded-xl">
-          <span class="block text-2xl font-bold font-mono text-orangeAction" id="counterTotal">3</span>
+          <span class="block text-2xl font-bold font-mono text-orangeAction" id="counterTotal">4</span>
           <span class="text-[11px] font-semibold tracking-wider text-slate-400 uppercase">Modules</span>
         </div>
         <div class="bg-slate-800/60 border border-slate-700/60 p-4 rounded-xl">
@@ -208,6 +208,40 @@
       </div>
     </div>
 
+    <!-- Class Card 4: First Experiences & Stepping Out of Your Comfort Zone (Module 4) -->
+    <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col md:flex-row md:items-center justify-between gap-6" id="taskCard-4">
+      <div class="flex items-start gap-4">
+        <div class="p-3 bg-emerald-50 text-emerald-700 rounded-xl border border-emerald-100 flex-shrink-0 text-2xl">
+          <i class="ph ph-compass"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap mb-1">
+            <span class="text-xs font-mono font-bold text-emerald-700 bg-emerald-50 border border-emerald-100 px-2 py-0.5 rounded">Module 4</span>
+            <span class="text-xs bg-slate-100 px-2 py-0.5 text-slate-600 rounded-md font-mono uppercase tracking-wider font-bold">Bold Moves B1+</span>
+          </div>
+          <h4 class="font-bold text-deepBlue text-lg">First Experiences &amp; Stepping Out of Your Comfort Zone</h4>
+          <p class="text-xs text-slate-500 mt-1">Narrative tenses, past contrast (used to), growth phrasal verbs, and reflective writing on taking full responsibility via Google Docs.</p>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between md:justify-end gap-3 border-t md:border-t-0 pt-4 md:pt-0 border-slate-100">
+        <!-- Status Switcher checkbox -->
+        <label class="flex items-center gap-2 cursor-pointer select-none">
+          <input type="checkbox" id="checkTask-4" onchange="toggleTaskStatus(4)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300">
+          <span class="text-xs font-mono font-bold text-slate-500 uppercase" id="statusLabel-4">Not Started</span>
+        </label>
+        
+        <!-- Dual Action Buttons -->
+        <div class="flex items-center gap-2 w-full sm:w-auto">
+          <a href="class_firstex.html" id="linkClass-4" class="bg-deepBlue hover:bg-slate-800 text-white font-semibold text-xs px-3.5 py-2.5 rounded-lg transition-colors flex items-center gap-1.5 justify-center flex-1 sm:flex-initial">
+            <i class="ph ph-book-open"></i> Class
+          </a>
+          <a href="homework_firstex.html" id="linkHomework-4" class="bg-orangeAction hover:bg-orangeHover text-white font-semibold text-xs px-3.5 py-2.5 rounded-lg transition-colors flex items-center gap-1.5 justify-center flex-1 sm:flex-initial">
+            <i class="ph ph-pencil-line"></i> Homework
+          </a>
+        </div>
+      </div>
+    </div>
+
   </div>
 
   <!-- ── TEACHER CONFIGURATION DASHBOARD (HIDDEN BY DEFAULT) ── -->
@@ -236,6 +270,20 @@
             </div>
           </div>
         </div>
+
+        <div class="space-y-3 p-4 bg-slate-50 rounded-xl border">
+          <span class="text-xs font-bold font-mono text-slate-600 uppercase">Module 4 Links (First Experiences &amp; Comfort Zone)</span>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-mono uppercase text-slate-500 mb-1">Class URL:</label>
+              <input type="text" id="inputClass4" class="w-full p-2.5 border rounded-lg focus:outline-none focus:border-orangeAction bg-white font-mono text-xs" placeholder="class_firstex.html">
+            </div>
+            <div>
+              <label class="block text-xs font-mono uppercase text-slate-500 mb-1">Homework URL:</label>
+              <input type="text" id="inputHw4" class="w-full p-2.5 border rounded-lg focus:outline-none focus:border-orangeAction bg-white font-mono text-xs" placeholder="homework_firstex.html">
+            </div>
+          </div>
+        </div>
       </div>
     </div>
     <button onclick="saveTeacherSettings()" class="bg-deepBlue hover:bg-slate-800 text-white font-semibold text-xs px-5 py-2.5 rounded-lg transition-colors font-mono">
@@ -252,7 +300,8 @@ let appState = {
   tasks: {
     1: { completed: false, classPath: "class_speed_life.html", hwPath: "homework_speed_life.html" },
     2: { completed: false, classPath: "class_your_online.html", hwPath: "homework_your_online.html" },
-    3: { completed: false, classPath: "class_time_pass.html", hwPath: "homework_passtime.html" }
+    3: { completed: false, classPath: "class_time_pass.html", hwPath: "homework_passtime.html" },
+    4: { completed: false, classPath: "class_firstex.html", hwPath: "homework_firstex.html" }
   }
 };
 
@@ -265,10 +314,14 @@ function saveTeacherSettings() {
   const nameVal = document.getElementById('inputStudentName').value.trim();
   const c3 = document.getElementById('inputClass3').value.trim();
   const h3 = document.getElementById('inputHw3').value.trim();
+  const c4 = document.getElementById('inputClass4').value.trim();
+  const h4 = document.getElementById('inputHw4').value.trim();
 
   if (nameVal) appState.studentName = nameVal;
   if (c3) appState.tasks[3].classPath = c3;
   if (h3) appState.tasks[3].hwPath = h3;
+  if (c4) appState.tasks[4].classPath = c4;
+  if (h4) appState.tasks[4].hwPath = h4;
 
   localStorage.setItem('metodo_fala_andre_hub_state', JSON.stringify(appState));
   syncDOM();
@@ -337,6 +390,9 @@ window.onload = function() {
       appState = JSON.parse(savedState);
       if (!appState.tasks[3]) {
         appState.tasks[3] = { completed: false, classPath: "class_time_pass.html", hwPath: "homework_passtime.html" };
+      }
+      if (!appState.tasks[4]) {
+        appState.tasks[4] = { completed: false, classPath: "class_firstex.html", hwPath: "homework_firstex.html" };
       }
     } catch (e) {
       console.error("Failure restoring localized states.", e);

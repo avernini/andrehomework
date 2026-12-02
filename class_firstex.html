@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MÉTODO FALA – Masterclass: First Experiences &amp; Stepping Out of Your Comfort Zone</title>
+<!-- Tailwind CSS & Phosphor Icons -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          deepBlue: '#0F172A',
+          bodyLight: '#F8FAFC',
+          orangeAction: '#C2410C',
+          orangeHover: '#EA580C',
+          darkSlate: '#334155',
+          softSand: '#F1F5F9',
+        }
+      }
+    }
+  }
+</script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap');
+  body { font-family: 'Inter', sans-serif; }
+  .mono { font-family: 'IBM Plex Mono', monospace; }
+  .section { display: none; }
+  .section.active { display: block; animation: fadeUp .3s ease forwards; }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .perspective-1000 { perspective: 1000px; }
+  .transform-style-3d { transform-style: preserve-3d; }
+  .backface-hidden { backface-visibility: hidden; }
+  .rotate-y-180 { transform: rotateY(180deg); }
+</style>
+</head>
+<body class="bg-deepBlue text-darkSlate min-h-screen text-[17px] antialiased">
+
+<!-- HEADER FALA COM PROGRESSO -->
+<header class="bg-deepBlue sticky top-0 z-50 border-b border-slate-800 shadow-md">
+  <div class="max-w-[1000px] mx-auto px-6 py-4 flex items-center justify-between gap-4">
+    <div class="flex items-center gap-3">
+      <div class="flex-shrink-0">
+        <button type="button" onclick="goTo(1)" class="cursor-pointer hover:opacity-95 text-left focus:outline-none transition-opacity group bg-transparent border-0 p-0" title="Return to start">
+          <span class="text-white font-bold tracking-wider text-lg mono group-hover:text-orangeAction transition-colors block">MÉTODO <span class="text-orangeAction">FALA</span></span>
+          <span class="block text-[10px] text-slate-400 font-mono uppercase tracking-widest">Masterclass · Bold Moves (B1+)</span>
+        </button>
+      </div>
+      <div class="h-6 w-[1px] bg-slate-700 hidden sm:block"></div>
+      <div class="hidden sm:block">
+        <h1 class="text-base font-bold text-white tracking-wide">First Experiences &amp; Comfort Zone</h1>
+        <p class="text-xs text-slate-400">Narrative Tenses &amp; Reflection · B1+ Adult Learner</p>
+      </div>
+    </div>
+    <div class="flex items-center gap-3">
+      <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider mono" id="progressLabel">Step 1 / 5</span>
+      <div class="w-24 sm:w-32 h-2.5 bg-slate-800 rounded-full overflow-hidden border border-slate-700">
+        <div class="h-full bg-orangeAction rounded-full transition-all duration-300" id="progressFill" style="width:20%"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- MAIN WORKSPACE -->
+<div class="bg-bodyLight w-full min-h-[calc(100vh-69px)]">
+  <main class="max-w-[1000px] mx-auto px-6 py-8 pb-24">
+
+    <!-- STEP 1 – WARM-UP & SCENARIO HOOK -->
+    <div class="section active" id="sec1">
+      <span class="inline-block text-xs font-bold tracking-widest text-orangeAction uppercase bg-orange-50 px-3 py-1 rounded-full mb-3 border border-orange-100 font-mono">Step 1: Scenario Hook &amp; Speaking Kickoff (5-8 min)</span>
+      <h2 class="text-3xl font-bold text-deepBlue mb-2 leading-tight">What Was a "First Time" That Changed How You See Yourself?</h2>
+      <p class="text-base text-slate-500 mb-6 leading-relaxed">Growth usually happens when we do something unfamiliar for the first time before feeling 100% ready. Let's talk about bold moves, awkward moments, and lessons learned:</p>
+
+      <!-- HERO BANNER -->
+      <div class="w-full h-52 rounded-2xl overflow-hidden mb-6 shadow-sm border border-slate-200 bg-gradient-to-r from-slate-900 via-amber-950 to-slate-900 flex items-center justify-between p-8 relative">
+        <div class="space-y-2 z-10 max-w-lg">
+          <span class="text-xs font-mono text-orangeAction bg-orange-950/80 px-2.5 py-1 rounded border border-orange-800 uppercase font-bold">Growth &amp; Life Stories</span>
+          <h3 class="text-white font-bold text-xl">First Experiences &amp; Stepping Out of Your Comfort Zone</h3>
+          <p class="text-slate-300 text-xs leading-relaxed">Sharing real stories about unfamiliar challenges, early doubts, and what becomes easier afterward.</p>
+        </div>
+        <div class="hidden sm:flex items-center justify-center z-10 text-orangeAction opacity-90">
+          <i class="ph-bold ph-compass text-6xl"></i>
+        </div>
+      </div>
+
+      <!-- WARM-UP DISCUSSION BOX -->
+      <div class="bg-slate-900 text-white rounded-2xl p-6 shadow-md mb-6 border border-slate-800 space-y-4">
+        <div class="flex items-center gap-2 text-orangeAction font-bold uppercase tracking-wider text-xs font-mono">
+          <i class="ph-bold ph-chats-teardrop text-base animate-pulse"></i> Speaking Warm-up Prompts (First Times &amp; Risk)
+        </div>
+        <div class="space-y-2.5 font-mono text-xs sm:text-sm text-slate-200 leading-relaxed">
+          <p>💬 <strong>1.</strong> Think of a memorable "first time" in your life—what were you expecting before you started?</p>
+          <p>💬 <strong>2.</strong> Do you usually prefer testing things quietly first, or jumping straight into action?</p>
+          <p>💬 <strong>3.</strong> What is one comfort-zone habit that feels safe, yet sometimes holds you back?</p>
+          <p>💬 <strong>4.</strong> Have you ever tried something unfamiliar that felt intimidating at first and rewarding later?</p>
+          <p>💬 <strong>5.</strong> If you could give advice to yourself before a big first step, what would you say?</p>
+        </div>
+      </div>
+
+      <!-- NAVEGAÇÃO STEP 1 -->
+      <div class="flex justify-end pt-4">
+        <button type="button" class="bg-orangeAction hover:bg-orangeHover text-white font-bold px-8 py-4 rounded-xl flex items-center gap-3 transition-all transform hover:-translate-y-0.5 shadow-md text-base cursor-pointer" onclick="goTo(2)">
+          Next: Vocabulary Lab <i class="ph-bold ph-arrow-right text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 2 – FLASHCARDS VOCABULARY LAB -->
+    <div class="section" id="sec2">
+      <span class="inline-block text-xs font-bold tracking-widest text-orangeAction uppercase bg-orange-50 px-3 py-1 rounded-full mb-3 border border-orange-100 font-mono">Step 2: Vocabulary Lab (8-10 min)</span>
+      <h2 class="text-2xl font-bold text-deepBlue mb-2">Expressive Verbs &amp; Phrases for Bold Steps</h2>
+      <p class="text-slate-500 mb-6 text-sm leading-relaxed">Click any card to inspect B1+ definitions, natural examples, and audio:</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-6" id="flashcardsGrid"></div>
+
+      <!-- NAVEGAÇÃO STEP 2 -->
+      <div class="flex justify-between items-center pt-4">
+        <button type="button" class="bg-white hover:bg-slate-100 text-deepBlue font-bold px-7 py-3.5 rounded-xl border border-slate-300 flex items-center gap-2.5 transition-colors shadow-sm text-sm cursor-pointer" onclick="goTo(1)">
+          <i class="ph-bold ph-arrow-left text-base"></i> Back
+        </button>
+        <button type="button" class="bg-orangeAction hover:bg-orangeHover text-white font-bold px-8 py-4 rounded-xl flex items-center gap-3 transition-all transform hover:-translate-y-0.5 shadow-md text-base cursor-pointer" onclick="goTo(3)">
+          Next: Grammar Calibration <i class="ph-bold ph-arrow-right text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 3 – GRAMMAR CALIBRATION -->
+    <div class="section" id="sec3">
+      <span class="inline-block text-xs font-bold tracking-widest text-orangeAction uppercase bg-orange-50 px-3 py-1 rounded-full mb-3 border border-orange-100 font-mono">Step 3: Grammar Calibration (10-12 min)</span>
+      <h2 class="text-2xl font-bold text-deepBlue mb-2">B1+ Storytelling: "Used To", Past Contrast &amp; Reflection</h2>
+      <p class="text-slate-500 mb-6 text-sm">To tell richer stories about growth, contrast past habits/mindsets (<strong>used to</strong>) with what happened (<strong>Simple Past / Past Continuous</strong>) and what is true now:</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 text-xs">
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm space-y-2">
+          <span class="font-bold text-orangeAction block uppercase font-mono tracking-wider text-[10px]">1. Past Mindset / Habit (used to)</span>
+          <div class="p-2.5 bg-slate-50 rounded border font-mono text-[11px] text-slate-700 space-y-1">
+            <p>• I <strong>used to hesitate</strong> before speaking up.</p>
+            <p>• We <strong>didn't use to</strong> plan trips alone.</p>
+          </div>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm space-y-2">
+          <span class="font-bold text-emerald-700 block uppercase font-mono tracking-wider text-[10px]">2. Turning Point (Past narrative)</span>
+          <div class="p-2.5 bg-slate-50 rounded border font-mono text-[11px] text-slate-700 space-y-1">
+            <p>• I <strong>was feeling</strong> nervous, but I <strong>went</strong> ahead.</p>
+            <p>• Everything <strong>shifted</strong> once I took the first step.</p>
+          </div>
+        </div>
+        <div class="bg-white border border-slate-200 rounded-xl p-4 shadow-sm space-y-2">
+          <span class="font-bold text-indigo-700 block uppercase font-mono tracking-wider text-[10px]">3. Contrast &amp; Payoff (although / now)</span>
+          <div class="p-2.5 bg-slate-50 rounded border font-mono text-[11px] text-slate-700 space-y-1">
+            <p>• <strong>Although</strong> it felt awkward, I learned a lot.</p>
+            <p>• Now I <strong>handle</strong> similar challenges calmly.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE DRILLS -->
+      <div class="bg-white border border-slate-200 rounded-xl p-5 shadow-sm mb-6 space-y-4">
+        <h4 class="text-xs font-bold font-mono text-slate-400 uppercase tracking-wider">Calibration Drills (4 Challenges)</h4>
+        
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-1.5" id="g-q-1">
+          <p class="font-semibold text-slate-800">1. "I ______ overthink every detail before trying something new, but I'm much more flexible now."</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="markGrammarDrill(1, 'wrong', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">used toing</button>
+            <button type="button" onclick="markGrammarDrill(1, 'correct', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">used to</button>
+          </div>
+          <p class="feedback hidden text-[11px] font-bold"></p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-1.5" id="g-q-2">
+          <p class="font-semibold text-slate-800">2. "______ I felt completely out of my depth on day one, I decided to stick with it."</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="markGrammarDrill(2, 'correct', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">Although</button>
+            <button type="button" onclick="markGrammarDrill(2, 'wrong', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">Because of</button>
+          </div>
+          <p class="feedback hidden text-[11px] font-bold"></p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-1.5" id="g-q-3">
+          <p class="font-semibold text-slate-800">3. "Before that experience, I ______ speak in front of large groups at all."</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="markGrammarDrill(3, 'wrong', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">didn't used to</button>
+            <button type="button" onclick="markGrammarDrill(3, 'correct', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">didn't use to</button>
+          </div>
+          <p class="feedback hidden text-[11px] font-bold"></p>
+        </div>
+
+        <div class="p-3 bg-slate-50 rounded-lg border border-slate-200 text-xs space-y-1.5" id="g-q-4">
+          <p class="font-semibold text-slate-800">4. "I ______ about quitting halfway through, until a small breakthrough gave me confidence."</p>
+          <div class="flex gap-2">
+            <button type="button" onclick="markGrammarDrill(4, 'correct', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">was thinking</button>
+            <button type="button" onclick="markGrammarDrill(4, 'wrong', this)" class="bg-white border border-slate-200 px-3 py-1.5 rounded-lg hover:border-orangeAction hover:bg-orange-50 font-medium font-mono text-slate-700 transition-all cursor-pointer">am thinking</button>
+          </div>
+          <p class="feedback hidden text-[11px] font-bold"></p>
+        </div>
+      </div>
+
+      <!-- NAVEGAÇÃO STEP 3 -->
+      <div class="flex justify-between items-center pt-4">
+        <button type="button" class="bg-white hover:bg-slate-100 text-deepBlue font-bold px-7 py-3.5 rounded-xl border border-slate-300 flex items-center gap-2.5 transition-colors shadow-sm text-sm cursor-pointer" onclick="goTo(2)">
+          <i class="ph-bold ph-arrow-left text-base"></i> Back
+        </button>
+        <button type="button" class="bg-orangeAction hover:bg-orangeHover text-white font-bold px-8 py-4 rounded-xl flex items-center gap-3 transition-all transform hover:-translate-y-0.5 shadow-md text-base cursor-pointer" onclick="goTo(4)">
+          Next: Strategic Case Files <i class="ph-bold ph-arrow-right text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 4 – STRATEGIC CASE FILES -->
+    <div class="section" id="sec4">
+      <span class="inline-block text-xs font-bold tracking-widest text-orangeAction uppercase bg-orange-50 px-3 py-1 rounded-full mb-3 border border-orange-100 font-mono">Step 4: Strategic Case Files (15-18 min)</span>
+      <h2 class="text-2xl font-bold text-deepBlue mb-2">5 Conversation Angles: First Times &amp; Comfort Zones</h2>
+      <p class="text-slate-500 mb-6 text-sm">Pick a conversation angle to share stories, opinions, and reflections through 4 guided questions:</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 mb-6">
+        <div class="md:col-span-4 space-y-2 flex flex-col">
+          <span class="text-xs font-bold text-slate-400 uppercase font-mono block">Choose Angle:</span>
+          
+          <button type="button" onclick="triggerDilemmaScenario('solotravel')" id="btn-scen-solotravel" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-backpack"></i></span>
+            <div><strong class="text-deepBlue block">1. First Solo Move or Trip</strong><span class="text-slate-400">Navigating a new place alone</span></div>
+          </button>
+
+          <button type="button" onclick="triggerDilemmaScenario('newrole')" id="btn-scen-newrole" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-briefcase"></i></span>
+            <div><strong class="text-deepBlue block">2. Taking Charge for the First Time</strong><span class="text-slate-400">Leading or deciding on your own</span></div>
+          </button>
+
+          <button type="button" onclick="triggerDilemmaScenario('publicspeak')" id="btn-scen-publicspeak" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-microphone"></i></span>
+            <div><strong class="text-deepBlue block">3. Speaking or Performing Live</strong><span class="text-slate-400">Putting yourself out there</span></div>
+          </button>
+
+          <button type="button" onclick="triggerDilemmaScenario('skillfromzero')" id="btn-scen-skillfromzero" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-trend-up"></i></span>
+            <div><strong class="text-deepBlue block">4. Starting From Zero</strong><span class="text-slate-400">Looking clumsy before improving</span></div>
+          </button>
+
+          <button type="button" onclick="triggerDilemmaScenario('sayingno')" id="btn-scen-sayingno" class="w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer">
+            <span class="w-8 h-8 rounded-lg bg-slate-900 text-orangeAction flex items-center justify-center font-bold text-xs"><i class="ph-bold ph-hand-palm"></i></span>
+            <div><strong class="text-deepBlue block">5. Setting a Bold Boundary</strong><span class="text-slate-400">Saying no or changing direction</span></div>
+          </button>
+        </div>
+
+        <div class="md:col-span-8 space-y-4">
+          <div id="dilemma-data-panel" class="hidden rounded-xl bg-white border border-slate-200 text-xs leading-relaxed shadow-sm overflow-hidden">
+            <div class="w-full h-[120px] bg-slate-900 flex items-center justify-center text-orangeAction text-4xl">
+              <span id="dilemma-icon-large"><i class="ph-bold ph-backpack"></i></span>
+            </div>
+            <div class="p-4">
+              <div class="flex items-center gap-2 mb-2 border-b pb-2">
+                <strong id="dilemma-title" class="text-deepBlue uppercase tracking-wider font-mono">Select an angle</strong>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-2">
+                <div class="bg-rose-50/40 p-3 rounded-lg border border-rose-100">
+                  <span class="font-bold text-rose-700 block uppercase text-[9px] font-mono mb-1">Why It Stretches You</span>
+                  <p id="dilemma-pros" class="text-slate-600 font-medium"></p>
+                </div>
+                <div class="bg-emerald-50/40 p-3 rounded-lg border border-emerald-100">
+                  <span class="font-bold text-emerald-700 block uppercase text-[9px] font-mono mb-1">Useful B1+ Language</span>
+                  <p id="dilemma-cons" class="text-slate-600 font-medium"></p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="teacher-talk-panel" class="hidden p-4 rounded-xl bg-slate-900 border border-slate-800 text-slate-100 text-xs shadow-md">
+            <div class="flex items-center gap-2 text-orangeAction font-bold uppercase tracking-wider text-[10px] mb-2 font-mono">
+              <i class="ph-bold ph-chats-teardrop text-sm animate-pulse"></i> Guided Discussion Prompts (4 Questions)
+            </div>
+            <div id="teacher-questions-box" class="space-y-2 font-mono text-white text-xs leading-relaxed bg-slate-950 p-3 rounded-lg border border-slate-800"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STATUS CONFIRMATION -->
+      <div class="bg-white border border-slate-200 rounded-xl p-4 flex justify-between items-center shadow-sm mb-4">
+        <div class="flex gap-3 items-center">
+          <div class="p-2 bg-slate-100 rounded-lg text-base"><i class="ph ph-check-square text-orangeAction"></i></div>
+          <div>
+            <h4 class="text-xs font-bold text-deepBlue">Interactive Case Analysis Completed</h4>
+            <p class="text-[11px] text-slate-500">Check this box to unlock the Error Spotting &amp; Revision Lab.</p>
+          </div>
+        </div>
+        <label class="flex items-center gap-2 cursor-pointer select-none">
+          <input type="checkbox" id="instr-check" onchange="toggleStep5Button()" class="rounded border-slate-300 text-orangeAction focus:ring-orangeAction w-4 h-4 cursor-pointer">
+          <span class="text-xs font-bold text-slate-600 uppercase">Confirmed</span>
+        </label>
+      </div>
+
+      <!-- NAVEGAÇÃO STEP 4 -->
+      <div class="flex justify-between items-center pt-4">
+        <button type="button" class="bg-white hover:bg-slate-100 text-deepBlue font-bold px-7 py-3.5 rounded-xl border border-slate-300 flex items-center gap-2.5 transition-colors shadow-sm text-sm cursor-pointer" onclick="goTo(3)">
+          <i class="ph-bold ph-arrow-left text-base"></i> Back
+        </button>
+        <button type="button" id="btn-to-step5" class="bg-orangeAction hover:bg-orangeHover text-white font-bold px-8 py-4 rounded-xl hidden items-center gap-3 transition-all transform hover:-translate-y-0.5 shadow-md text-base cursor-pointer" onclick="goTo(5)">
+          Next: Error Spotting Lab <i class="ph-bold ph-arrow-right text-lg"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- STEP 5 – ERROR SPOTTING & REVISION LAB -->
+    <div class="section" id="sec5">
+      <span class="inline-block text-xs font-bold tracking-widest text-emerald-700 uppercase bg-emerald-50 px-3 py-1 rounded-full mb-3 border border-emerald-100 font-mono">Step 5: Error Spotting &amp; Revision Lab (10-15 min)</span>
+      <h2 class="text-2xl font-bold text-deepBlue mb-2">Executive Proofreading: Polishing Personal Stories</h2>
+      <p class="text-sm text-slate-500 mb-6">Read the reflections below and click the incorrect grammar or phrasing choices to fix them:</p>
+
+      <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm mb-6 space-y-6">
+        <div class="flex items-center justify-between border-b pb-3">
+          <span class="text-xs font-mono font-bold text-orangeAction uppercase" id="error-counter">Review 1 of 2</span>
+          <span class="text-xs font-mono text-slate-400">Target: Used To &amp; Narrative Flow</span>
+        </div>
+
+        <div>
+          <span class="text-xs font-mono text-slate-400 block mb-1">Task Context:</span>
+          <p id="error-task-prompt" class="text-sm font-semibold text-deepBlue bg-slate-50 p-3 rounded-xl border border-slate-200">
+            Carregando tarefa...
+          </p>
+        </div>
+
+        <!-- TEXTO COM ERROS CLICÁVEIS -->
+        <div class="p-5 bg-slate-900 rounded-xl border border-slate-800 text-slate-200 text-sm leading-loose font-mono" id="error-text-container">
+          <!-- Preenchido via JS -->
+        </div>
+
+        <div id="error-feedback" class="hidden p-3 rounded-xl text-xs font-mono"></div>
+
+        <div class="flex justify-between items-center pt-2">
+          <button type="button" onclick="resetErrorReview()" class="bg-white hover:bg-slate-100 text-deepBlue border border-slate-200 text-xs font-semibold px-4 py-2 rounded-lg transition-all cursor-pointer">
+            Reset Selections
+          </button>
+          <button type="button" onclick="nextErrorReview()" id="btn-next-review" class="bg-slate-300 text-slate-500 text-xs font-semibold px-6 py-2.5 rounded-lg transition-all shadow cursor-not-allowed" disabled>
+            Next Review
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-slate-900 text-white rounded-xl p-5 text-center shadow-md border border-slate-800">
+        <h4 class="text-sm font-bold mb-1 font-mono uppercase tracking-wider text-orangeAction">Save Learning Progress</h4>
+        <p class="text-xs text-slate-400 mb-4 leading-relaxed">Completed all 5 steps of the Comfort Zone Masterclass?</p>
+        <button type="button" onclick="alert('Session completed successfully! Great job sharing stories about growth and first steps.')" class="inline-flex items-center gap-2 bg-white hover:bg-slate-100 text-deepBlue font-bold uppercase px-5.5 py-3.5 rounded-xl transition-all shadow font-mono cursor-pointer">
+          Finish Masterclass <i class="ph-bold ph-check text-base"></i>
+        </button>
+      </div>
+
+      <!-- NAVEGAÇÃO STEP 5 -->
+      <div class="flex justify-start pt-4">
+        <button type="button" class="bg-white hover:bg-slate-100 text-deepBlue font-bold px-7 py-3.5 rounded-xl border border-slate-300 flex items-center gap-2.5 transition-colors shadow-sm text-sm cursor-pointer" onclick="goTo(4)">
+          <i class="ph-bold ph-arrow-left text-base"></i> Back
+        </button>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- SCRIPT LOGIC -->
+<script>
+let currentSection = 1;
+
+function goTo(n) {
+  const targetId = 'sec' + n;
+  const targetEl = document.getElementById(targetId);
+  if (!targetEl) return;
+
+  document.querySelectorAll('.section').forEach(sec => {
+    sec.classList.remove('active');
+  });
+
+  targetEl.classList.add('active');
+  currentSection = n;
+
+  const progressFill = document.getElementById('progressFill');
+  const progressLabel = document.getElementById('progressLabel');
+  if (progressFill) progressFill.style.width = (n * 20) + '%';
+  if (progressLabel) progressLabel.textContent = 'Step ' + n + ' / 5';
+
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function toggleStep5Button() {
+  const isChecked = document.getElementById('instr-check').checked;
+  const btn = document.getElementById('btn-to-step5');
+  if (btn) {
+    if (isChecked) {
+      btn.classList.remove('hidden');
+      btn.classList.add('inline-flex');
+    } else {
+      btn.classList.add('hidden');
+      btn.classList.remove('inline-flex');
+    }
+  }
+}
+
+// FLASHCARDS LAB (First Experiences & Comfort Zone)
+const flashcardsData = [
+  { en: "Step up", def: "Take responsibility or action when a situation calls for it.", ex: "She stepped up to lead the project when plans changed.", icon: "ph-arrow-circle-up", color: "bg-blue-600" },
+  { en: "Take a leap", def: "Do something bold or risky without knowing every detail in advance.", ex: "Moving to a new city was a big leap, but worth it.", icon: "ph-rocket-launch", color: "bg-indigo-600" },
+  { en: "Push through", def: "Keep going despite difficulty, fear, or tiredness.", ex: "My first week was tiring, so I just pushed through.", icon: "ph-flame", color: "bg-emerald-600" },
+  { en: "Figure out", def: "Find a solution or understand how something works through practice.", ex: "I didn't know the system at first, but I figured it out.", icon: "ph-puzzle-piece", color: "bg-amber-600" },
+  { en: "Hesitate", def: "Pause before acting because you feel unsure or nervous.", ex: "I hesitated for a minute, then introduced myself.", icon: "ph-pause-circle", color: "bg-cyan-600" },
+  { en: "Pay off", def: "Bring good results later after effort or risk.", ex: "Stepping out of my comfort zone really paid off.", icon: "ph-medal", color: "bg-purple-600" },
+  { en: "Get used to", def: "Become familiar with a new routine, place, or feeling.", ex: "It took two weeks to get used to the faster pace.", icon: "ph-repeat", color: "bg-rose-600" },
+  { en: "Back down", def: "Withdraw or give up under pressure or doubt.", ex: "The challenge felt tough, yet I didn't back down.", icon: "ph-shield", color: "bg-slate-700" }
+];
+
+function renderFlashcards() {
+  const grid = document.getElementById('flashcardsGrid');
+  if (!grid) return;
+  grid.innerHTML = '';
+  flashcardsData.forEach((card, idx) => {
+    let wrapper = document.createElement('div');
+    wrapper.className = "perspective-1000 w-full h-64 cursor-pointer";
+    wrapper.onclick = function() {
+      this.querySelector('.card-inner').classList.toggle('rotate-y-180');
+    };
+    wrapper.innerHTML = `
+      <div class="card-inner relative w-full h-full duration-500 transform-style-3d shadow-sm rounded-xl">
+        <div class="absolute inset-0 w-full h-full bg-white border border-slate-200 rounded-xl overflow-hidden flex flex-col justify-between backface-hidden">
+          <div class="h-28 w-full ${card.color} flex items-center justify-center text-white">
+            <i class="ph-bold ${card.icon} text-5xl"></i>
+          </div>
+          <div class="p-3 flex flex-col justify-between flex-1">
+            <div class="flex items-center justify-between">
+              <span class="text-[9px] font-mono text-slate-400 uppercase">#${idx+1} · Click</span>
+              <button type="button" onclick="event.stopPropagation(); audioSpeak('${card.en}')" class="w-6 h-6 rounded-full bg-orange-50 text-orangeAction flex items-center justify-center hover:bg-orangeAction hover:text-white transition-colors cursor-pointer">
+                <i class="ph-bold ph-speaker-high text-xs"></i>
+              </button>
+            </div>
+            <div class="text-center"><h4 class="text-deepBlue font-mono font-bold text-xs">${card.en}</h4></div>
+          </div>
+        </div>
+        <div class="absolute inset-0 w-full h-full bg-deepBlue text-white rounded-xl p-4 flex flex-col justify-between backface-hidden rotate-y-180">
+          <div class="flex items-center justify-between">
+            <span class="text-[9px] font-mono text-orangeAction uppercase">Growth Expression</span>
+            <span class="text-[9px] font-mono text-slate-400">B1+</span>
+          </div>
+          <div class="space-y-1.5 text-left">
+            <p class="text-[11px] text-slate-200 leading-snug"><strong>Meaning:</strong> ${card.def}</p>
+            <p class="text-[11px] text-orange-300 italic leading-snug"><strong>Ex:</strong> "${card.ex}"</p>
+          </div>
+          <div class="text-center"><span class="text-[9px] text-slate-400 italic">Back Side</span></div>
+        </div>
+      </div>
+    `;
+    grid.appendChild(wrapper);
+  });
+}
+
+function audioSpeak(word) {
+  window.speechSynthesis.cancel();
+  const tts = new SpeechSynthesisUtterance(word);
+  tts.lang = 'en-US';
+  tts.rate = 0.85;
+  window.speechSynthesis.speak(tts);
+}
+
+// DRILLS GRAMATICAIS
+function markGrammarDrill(qNum, status, btn) {
+  const row = document.getElementById('g-q-' + qNum);
+  const fb = row.querySelector('.feedback');
+  fb.classList.remove('hidden');
+  row.querySelectorAll('button').forEach(b => b.className = "bg-white border px-3 py-1.5 rounded-lg text-slate-700 font-medium text-xs border-slate-200 hover:bg-slate-50 transition-all cursor-pointer");
+
+  if (status === 'correct') {
+    btn.className = "bg-emerald-50 border border-emerald-400 text-emerald-800 font-semibold px-3 py-1.5 rounded-lg text-xs";
+    fb.className = "feedback text-[11px] font-bold text-emerald-600 mt-1";
+    fb.textContent = "✓ Correct! Natural B1+ storytelling structure.";
+  } else {
+    btn.className = "bg-rose-50 border border-rose-400 text-rose-800 font-semibold px-3 py-1.5 rounded-lg text-xs";
+    fb.className = "feedback text-[11px] font-bold text-rose-600 mt-1";
+    fb.textContent = "✗ Incorrect. Check the verb form, contrast linker, or tense sequence.";
+  }
+}
+
+// STEP 4: CASOS ESTRATÉGICOS
+const dilemmaScenariosData = {
+  solotravel: {
+    icon: "ph-backpack",
+    title: "1. First Solo Move or Trip",
+    pros: "Being in a new city or environment without your usual support system.",
+    cons: "Target Language: 'used to rely on, figured out, got used to, paid off'",
+    questions: [
+      "1. What felt unfamiliar or intimidating during your first solo trip or move?",
+      "2. What mistake or surprise taught you something useful along the way?",
+      "3. How long did it take before you felt genuinely comfortable?",
+      "4. What did that experience change about how you handle independence?"
+    ],
+    btnId: "btn-scen-solotravel"
+  },
+  newrole: {
+    icon: "ph-briefcase",
+    title: "2. Taking Charge for the First Time",
+    pros: "Making decisions or running something on your own instead of following someone else's lead.",
+    cons: "Target Language: 'stepped up, used to wait, pushed through, although'",
+    questions: [
+      "1. When did you first have to take full responsibility for a decision or project?",
+      "2. What were you worried might go wrong at the beginning?",
+      "3. How did your mindset shift once things started moving?",
+      "4. What would you do differently if you faced that moment again today?"
+    ],
+    btnId: "btn-scen-newrole"
+  },
+  publicspeak: {
+    icon: "ph-microphone",
+    title: "3. Speaking or Performing Live",
+    pros: "Talking in front of others, presenting an idea, or expressing yourself in a second language.",
+    cons: "Target Language: 'hesitated, was feeling, pushed through, got used to'",
+    questions: [
+      "1. What was going through your mind right before your first live presentation or talk?",
+      "2. How did your body and voice react when you actually started?",
+      "3. What helped you keep going when you felt self-conscious?",
+      "4. Why does doing something slightly scary make future attempts easier?"
+    ],
+    btnId: "btn-scen-publicspeak"
+  },
+  skillfromzero: {
+    icon: "ph-trend-up",
+    title: "4. Starting From Zero",
+    pros: "Feeling like a beginner again—slow, imperfect, or unsure—after being good at other things.",
+    cons: "Target Language: 'didn't use to know, figured out, although, paid off'",
+    questions: [
+      "1. What skill or activity made you feel like a complete beginner recently?",
+      "2. How do you handle frustration when progress feels slow at first?",
+      "3. What small win made you feel, 'Okay, I can actually do this'?",
+      "4. What does starting from zero teach you about patience?"
+    ],
+    btnId: "btn-scen-skillfromzero"
+  },
+  sayingno: {
+    icon: "ph-hand-palm",
+    title: "5. Setting a Bold Boundary",
+    pros: "Saying no, declining something expected of you, or choosing a different path.",
+    cons: "Target Language: 'used to say yes, hesitated, stepped up, now'",
+    questions: [
+      "1. Why is saying 'no' or setting a boundary sometimes harder than working hard?",
+      "2. When did you first set a boundary that felt uncomfortable at the time?",
+      "3. How did people react—and how did you feel afterward?",
+      "4. Where do you still want to be firmer with your time or energy?"
+    ],
+    btnId: "btn-scen-sayingno"
+  }
+};
+
+function triggerDilemmaScenario(key) {
+  const data = dilemmaScenariosData[key];
+  document.querySelectorAll('[id^="btn-scen-"]').forEach(b => {
+    b.className = "w-full text-left bg-white border border-slate-200 hover:border-orangeAction p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all cursor-pointer";
+  });
+  document.getElementById(data.btnId).className = "w-full text-left bg-orangeAction border border-orangeAction text-white p-2.5 rounded-xl text-xs flex items-center gap-3 transition-all font-semibold shadow-sm cursor-pointer";
+
+  document.getElementById('dilemma-data-panel').classList.remove('hidden');
+  document.getElementById('teacher-talk-panel').classList.remove('hidden');
+
+  document.getElementById('dilemma-icon-large').innerHTML = `<i class="ph-bold ${data.icon}"></i>`;
+  document.getElementById('dilemma-title').textContent = data.title;
+  document.getElementById('dilemma-pros').textContent = data.pros;
+  document.getElementById('dilemma-cons').textContent = data.cons;
+
+  const qBox = document.getElementById('teacher-questions-box');
+  qBox.innerHTML = data.questions.map(q => `<p class="font-medium p-1">• ${q}</p>`).join('');
+}
+
+// STEP 5: ERROR SPOTTING LAB
+const errorReviewsData = [
+  {
+    prompt: "Review 1: Spot the 3 grammar/phrasing errors in this personal story.",
+    tokens: [
+      { id: 0, text: "I", isError: false },
+      { id: 1, text: "used", isError: false },
+      { id: 2, text: "to", isError: false },
+      { id: 3, text: "feeling", isError: true, correction: "feel" },
+      { id: 4, text: "nervous", isError: false },
+      { id: 5, text: "before", isError: false },
+      { id: 6, text: "big", isError: false },
+      { id: 7, text: "changes.", isError: false },
+      { id: 8, text: "Last", isError: false },
+      { id: 9, text: "year,", isError: false },
+      { id: 10, text: "I", isError: false },
+      { id: 11, text: "take", isError: true, correction: "took" },
+      { id: 12, text: "a", isError: false },
+      { id: 13, text: "leap", isError: false },
+      { id: 14, text: "and", isError: false },
+      { id: 15, text: "it", isError: false },
+      { id: 16, text: "really", isError: false },
+      { id: 17, text: "pay", isError: true, correction: "paid" },
+      { id: 18, text: "off.", isError: false }
+    ],
+    targetErrorIds: [3, 11, 17],
+    explanations: {
+      3: "Error: After 'used to', use the base verb 'feel', not 'feeling'.",
+      11: "Error: Past time marker 'Last year' requires Simple Past 'took'.",
+      17: "Error: Keep the completed past result in Simple Past: 'paid off'."
+    }
+  },
+  {
+    prompt: "Review 2: Spot the 3 errors in this reflection about comfort zones.",
+    tokens: [
+      { id: 0, text: "I", isError: false },
+      { id: 1, text: "wasn't", isError: false },
+      { id: 2, text: "used", isError: false },
+      { id: 3, text: "to", isError: false },
+      { id: 4, text: "handle", isError: true, correction: "handling" },
+      { id: 5, text: "so", isError: false },
+      { id: 6, text: "much", isError: false },
+      { id: 7, text: "uncertainty.", isError: false },
+      { id: 8, text: "Although", isError: false },
+      { id: 9, text: "I", isError: false },
+      { id: 10, text: "hesitate", isError: true, correction: "hesitated" },
+      { id: 11, text: "at", isError: false },
+      { id: 12, text: "first,", isError: false },
+      { id: 13, text: "I", isError: false },
+      { id: 14, text: "figuring", isError: true, correction: "figured" },
+      { id: 15, text: "things", isError: false },
+      { id: 16, text: "out", isError: false },
+      { id: 17, text: "step", isError: false },
+      { id: 18, text: "by", isError: false },
+      { id: 19, text: "step.", isError: false }
+    ],
+    targetErrorIds: [4, 10, 14],
+    explanations: {
+      4: "Error: In 'be used to + -ing' ('wasn't used to'), use the '-ing' form: 'handling'.",
+      10: "Error: Past narrative requires Simple Past 'hesitated'.",
+      14: "Error: Completed past action requires Simple Past 'figured', not '-ing'."
+    }
+  }
+];
+
+let currentReviewIdx = 0;
+let foundErrorsCount = 0;
+let userSelectedErrors = new Set();
+
+function loadErrorReview() {
+  const review = errorReviewsData[currentReviewIdx];
+  document.getElementById('error-counter').textContent = `Review ${currentReviewIdx + 1} of ${errorReviewsData.length}`;
+  document.getElementById('error-task-prompt').textContent = review.prompt;
+  
+  foundErrorsCount = 0;
+  userSelectedErrors.clear();
+  document.getElementById('error-feedback').classList.add('hidden');
+  document.getElementById('btn-next-review').disabled = true;
+  document.getElementById('btn-next-review').className = "bg-slate-300 text-slate-500 text-xs font-semibold px-6 py-2.5 rounded-lg transition-all shadow cursor-not-allowed";
+
+  const container = document.getElementById('error-text-container');
+  container.innerHTML = '';
+
+  review.tokens.forEach(token => {
+    let span = document.createElement('span');
+    span.textContent = token.text + " ";
+    span.className = "cursor-pointer px-1.5 py-0.5 rounded transition-all inline-block hover:bg-slate-800 text-slate-300";
+    span.onclick = function() {
+      handleTokenClick(token, span, review);
+    };
+    container.appendChild(span);
+  });
+}
+
+function handleTokenClick(token, span, review) {
+  const fb = document.getElementById('error-feedback');
+  fb.classList.remove('hidden');
+
+  if (token.isError) {
+    if (!userSelectedErrors.has(token.id)) {
+      userSelectedErrors.add(token.id);
+      foundErrorsCount++;
+      span.className = "cursor-pointer px-1.5 py-0.5 rounded transition-all inline-block bg-emerald-950 text-emerald-300 border border-emerald-700 font-bold";
+      span.innerHTML = `${token.text} <span class="text-xs text-emerald-400 font-mono">(${token.correction}✓)</span> `;
+      
+      fb.className = "p-3 rounded-xl text-xs font-mono bg-emerald-50 border border-emerald-300 text-emerald-900";
+      fb.innerHTML = `<strong>✓ Correct Spot!</strong> ${review.explanations[token.id]}`;
+
+      if (foundErrorsCount === review.targetErrorIds.length) {
+        fb.innerHTML += "<br><strong>🎉 All errors in this story successfully identified and revised!</strong>";
+        const nextBtn = document.getElementById('btn-next-review');
+        nextBtn.disabled = false;
+        nextBtn.className = "bg-orangeAction hover:bg-orangeHover text-white text-xs font-semibold px-6 py-2.5 rounded-lg transition-all shadow cursor-pointer";
+      }
+    }
+  } else {
+    span.className = "cursor-pointer px-1.5 py-0.5 rounded transition-all inline-block bg-rose-950 text-rose-300 border border-rose-800 line-through";
+    fb.className = "p-3 rounded-xl text-xs font-mono bg-rose-50 border border-rose-300 text-rose-900";
+    fb.textContent = "✗ This word works fine here. Look for verb tense, 'used to' structure, or narrative flow errors.";
+  }
+}
+
+function resetErrorReview() {
+  loadErrorReview();
+}
+
+function nextErrorReview() {
+  currentReviewIdx++;
+  if (currentReviewIdx < errorReviewsData.length) {
+    loadErrorReview();
+  } else {
+    document.getElementById('error-counter').textContent = "Completed! 🎉";
+    document.getElementById('error-task-prompt').textContent = "Parabéns! Todas as revisões sobre primeiras experiências e zona de conforto foram concluídas com sucesso.";
+    document.getElementById('error-text-container').innerHTML = "<p class='text-center text-emerald-400 font-mono py-6'>Masterclass fully completed. Great reflection and storytelling!</p>";
+    document.getElementById('btn-next-review').classList.add('hidden');
+  }
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  renderFlashcards();
+  loadErrorReview();
+});
+</script>
+</body>
+</html>
