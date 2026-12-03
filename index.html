@@ -86,7 +86,7 @@
 
       <div class="grid grid-cols-2 gap-3 text-center">
         <div class="bg-slate-800/60 border border-slate-700/60 p-4 rounded-xl">
-          <span class="block text-2xl font-bold font-mono text-orangeAction" id="counterTotal">4</span>
+          <span class="block text-2xl font-bold font-mono text-orangeAction" id="counterTotal">5</span>
           <span class="text-[11px] font-semibold tracking-wider text-slate-400 uppercase">Modules</span>
         </div>
         <div class="bg-slate-800/60 border border-slate-700/60 p-4 rounded-xl">
@@ -101,7 +101,7 @@
   <div class="space-y-4 mb-8">
     <div class="flex items-center justify-between">
       <h3 class="text-xs font-bold uppercase tracking-widest text-slate-400 font-mono">Modules &amp; Homework Repository</h3>
-      <button onclick="toggleTeacherSettings()" class="text-xs font-bold font-mono text-slate-400 hover:text-orangeAction transition-colors flex items-center gap-1">
+      <button type="button" onclick="toggleTeacherSettings()" class="text-xs font-bold font-mono text-slate-400 hover:text-orangeAction transition-colors flex items-center gap-1 cursor-pointer">
         <i class="ph ph-gear"></i> Setup Hub
       </button>
     </div>
@@ -124,7 +124,7 @@
       <div class="flex flex-col sm:flex-row items-center justify-between md:justify-end gap-3 border-t md:border-t-0 pt-4 md:pt-0 border-slate-100">
         <!-- Status Switcher checkbox -->
         <label class="flex items-center gap-2 cursor-pointer select-none">
-          <input type="checkbox" id="checkTask-1" onchange="toggleTaskStatus(1)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300">
+          <input type="checkbox" id="checkTask-1" onchange="toggleTaskStatus(1)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300 cursor-pointer">
           <span class="text-xs font-mono font-bold text-slate-500 uppercase" id="statusLabel-1">Not Started</span>
         </label>
         
@@ -158,7 +158,7 @@
       <div class="flex flex-col sm:flex-row items-center justify-between md:justify-end gap-3 border-t md:border-t-0 pt-4 md:pt-0 border-slate-100">
         <!-- Status Switcher checkbox -->
         <label class="flex items-center gap-2 cursor-pointer select-none">
-          <input type="checkbox" id="checkTask-2" onchange="toggleTaskStatus(2)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300">
+          <input type="checkbox" id="checkTask-2" onchange="toggleTaskStatus(2)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300 cursor-pointer">
           <span class="text-xs font-mono font-bold text-slate-500 uppercase" id="statusLabel-2">Not Started</span>
         </label>
         
@@ -192,7 +192,7 @@
       <div class="flex flex-col sm:flex-row items-center justify-between md:justify-end gap-3 border-t md:border-t-0 pt-4 md:pt-0 border-slate-100">
         <!-- Status Switcher checkbox -->
         <label class="flex items-center gap-2 cursor-pointer select-none">
-          <input type="checkbox" id="checkTask-3" onchange="toggleTaskStatus(3)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300">
+          <input type="checkbox" id="checkTask-3" onchange="toggleTaskStatus(3)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300 cursor-pointer">
           <span class="text-xs font-mono font-bold text-slate-500 uppercase" id="statusLabel-3">Not Started</span>
         </label>
         
@@ -226,7 +226,7 @@
       <div class="flex flex-col sm:flex-row items-center justify-between md:justify-end gap-3 border-t md:border-t-0 pt-4 md:pt-0 border-slate-100">
         <!-- Status Switcher checkbox -->
         <label class="flex items-center gap-2 cursor-pointer select-none">
-          <input type="checkbox" id="checkTask-4" onchange="toggleTaskStatus(4)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300">
+          <input type="checkbox" id="checkTask-4" onchange="toggleTaskStatus(4)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300 cursor-pointer">
           <span class="text-xs font-mono font-bold text-slate-500 uppercase" id="statusLabel-4">Not Started</span>
         </label>
         
@@ -242,13 +242,47 @@
       </div>
     </div>
 
+    <!-- Class Card 5: The Ban on Betting Platforms in Brazil (Module 5) -->
+    <div class="bg-white border border-slate-200 rounded-xl p-6 shadow-sm hover:shadow-md hover:border-slate-300 transition-all flex flex-col md:flex-row md:items-center justify-between gap-6" id="taskCard-5">
+      <div class="flex items-start gap-4">
+        <div class="p-3 bg-rose-50 text-rose-700 rounded-xl border border-rose-100 flex-shrink-0 text-2xl">
+          <i class="ph ph-scales"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2 flex-wrap mb-1">
+            <span class="text-xs font-mono font-bold text-rose-700 bg-rose-50 border border-rose-100 px-2 py-0.5 rounded">Module 5</span>
+            <span class="text-xs bg-slate-100 px-2 py-0.5 text-slate-600 rounded-md font-mono uppercase tracking-wider font-bold">Society &amp; Regulation · B2</span>
+          </div>
+          <h4 class="font-bold text-deepBlue text-lg">The Ban on Betting Platforms in Brazil</h4>
+          <p class="text-xs text-slate-500 mt-1">Digital economy, gambling regulation, cause/contrast/purpose connectors, discussion cases, and sentence syntax assembly.</p>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row items-center justify-between md:justify-end gap-3 border-t md:border-t-0 pt-4 md:pt-0 border-slate-100">
+        <!-- Status Switcher checkbox -->
+        <label class="flex items-center gap-2 cursor-pointer select-none">
+          <input type="checkbox" id="checkTask-5" onchange="toggleTaskStatus(5)" class="w-4 h-4 rounded text-orangeAction focus:ring-orangeAction border-slate-300 cursor-pointer">
+          <span class="text-xs font-mono font-bold text-slate-500 uppercase" id="statusLabel-5">Not Started</span>
+        </label>
+        
+        <!-- Dual Action Buttons (Homework disabled/light style) -->
+        <div class="flex items-center gap-2 w-full sm:w-auto">
+          <a href="class_fortune.html" id="linkClass-5" class="bg-deepBlue hover:bg-slate-800 text-white font-semibold text-xs px-3.5 py-2.5 rounded-lg transition-colors flex items-center gap-1.5 justify-center flex-1 sm:flex-initial">
+            <i class="ph ph-book-open"></i> Class
+          </a>
+          <button type="button" id="linkHomework-5" disabled aria-disabled="true" title="No homework for this module" class="bg-orange-100 text-orange-400 border border-orange-200/80 font-semibold text-xs px-3.5 py-2.5 rounded-lg flex items-center gap-1.5 justify-center flex-1 sm:flex-initial cursor-not-allowed opacity-75 select-none">
+            <i class="ph ph-pencil-line"></i> Homework
+          </button>
+        </div>
+      </div>
+    </div>
+
   </div>
 
   <!-- ── TEACHER CONFIGURATION DASHBOARD (HIDDEN BY DEFAULT) ── -->
   <div id="teacherSettings" class="bg-white border border-slate-200 rounded-xl p-6 hidden transition-all animate-fadeUp">
     <div class="flex items-center justify-between border-b pb-3 mb-4">
       <span class="text-xs font-mono font-bold text-orangeAction uppercase">Hub Customization Panel</span>
-      <button onclick="toggleTeacherSettings()" class="text-slate-400 hover:text-slate-600 text-sm font-bold">Close <i class="ph ph-x"></i></button>
+      <button type="button" onclick="toggleTeacherSettings()" class="text-slate-400 hover:text-slate-600 text-sm font-bold cursor-pointer">Close <i class="ph ph-x"></i></button>
     </div>
     
     <div class="grid grid-cols-1 gap-4 text-sm mb-4">
@@ -284,9 +318,23 @@
             </div>
           </div>
         </div>
+
+        <div class="space-y-3 p-4 bg-slate-50 rounded-xl border">
+          <span class="text-xs font-bold font-mono text-slate-600 uppercase">Module 5 Link (Betting Platforms in Brazil)</span>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-mono uppercase text-slate-500 mb-1">Class URL:</label>
+              <input type="text" id="inputClass5" class="w-full p-2.5 border rounded-lg focus:outline-none focus:border-orangeAction bg-white font-mono text-xs" placeholder="class_fortune.html">
+            </div>
+            <div>
+              <label class="block text-xs font-mono uppercase text-slate-500 mb-1">Homework Status:</label>
+              <input type="text" id="inputHw5" class="w-full p-2.5 border rounded-lg bg-slate-100 text-slate-400 font-mono text-xs" value="Disabled (No Homework)" disabled>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-    <button onclick="saveTeacherSettings()" class="bg-deepBlue hover:bg-slate-800 text-white font-semibold text-xs px-5 py-2.5 rounded-lg transition-colors font-mono">
+    <button type="button" onclick="saveTeacherSettings()" class="bg-deepBlue hover:bg-slate-800 text-white font-semibold text-xs px-5 py-2.5 rounded-lg transition-colors font-mono cursor-pointer">
       Save Dashboard Matrix
     </button>
   </div>
@@ -301,7 +349,8 @@ let appState = {
     1: { completed: false, classPath: "class_speed_life.html", hwPath: "homework_speed_life.html" },
     2: { completed: false, classPath: "class_your_online.html", hwPath: "homework_your_online.html" },
     3: { completed: false, classPath: "class_time_pass.html", hwPath: "homework_passtime.html" },
-    4: { completed: false, classPath: "class_firstex.html", hwPath: "homework_firstex.html" }
+    4: { completed: false, classPath: "class_firstex.html", hwPath: "homework_firstex.html" },
+    5: { completed: false, classPath: "class_fortune.html", hwPath: null }
   }
 };
 
@@ -316,12 +365,14 @@ function saveTeacherSettings() {
   const h3 = document.getElementById('inputHw3').value.trim();
   const c4 = document.getElementById('inputClass4').value.trim();
   const h4 = document.getElementById('inputHw4').value.trim();
+  const c5 = document.getElementById('inputClass5').value.trim();
 
   if (nameVal) appState.studentName = nameVal;
   if (c3) appState.tasks[3].classPath = c3;
   if (h3) appState.tasks[3].hwPath = h3;
   if (c4) appState.tasks[4].classPath = c4;
   if (h4) appState.tasks[4].hwPath = h4;
+  if (c5) appState.tasks[5].classPath = c5;
 
   localStorage.setItem('metodo_fala_andre_hub_state', JSON.stringify(appState));
   syncDOM();
@@ -355,11 +406,13 @@ function syncDOM() {
     const inputH = document.getElementById(`inputHw${id}`);
 
     if (inputC && inputC.value === '') inputC.value = task.classPath;
-    if (inputH && inputH.value === '') inputH.value = task.hwPath;
+    if (inputH && inputH.value === '' && task.hwPath) inputH.value = task.hwPath;
 
     if (checkbox) checkbox.checked = task.completed;
     if (classLink) classLink.setAttribute('href', task.classPath);
-    if (hwLink) hwLink.setAttribute('href', task.hwPath);
+    if (hwLink && task.hwPath && hwLink.tagName === 'A') {
+      hwLink.setAttribute('href', task.hwPath);
+    }
 
     if (task.completed) {
       completedCount++;
@@ -394,6 +447,9 @@ window.onload = function() {
       if (!appState.tasks[4]) {
         appState.tasks[4] = { completed: false, classPath: "class_firstex.html", hwPath: "homework_firstex.html" };
       }
+      if (!appState.tasks[5]) {
+        appState.tasks[5] = { completed: false, classPath: "class_fortune.html", hwPath: null };
+      }
     } catch (e) {
       console.error("Failure restoring localized states.", e);
     }
@@ -403,3 +459,4 @@ window.onload = function() {
 </script>
 </body>
 </html>
+```[cite: 11, 12]
